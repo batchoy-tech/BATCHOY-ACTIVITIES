@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>BatchoyFlix</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: linear-gradient(135deg, #1a0033, #330066);
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        min-height: 100vh;
+      }
+
+      .header {
+        background-color: rgba(0, 0, 0, 0.85);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        padding: 15px 5%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #333;
+      }
+
+      .logo {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #e50914;
+        text-shadow: 0 0 10px #e50914;
+      }
+
+      .search-container {
+        position: relative;
+        width: 40%;
+        max-width: 400px;
+      }
+
+      .search {
+        width: 100%;
+        height: 45px;
+        padding: 0 20px 0 50px;
+        border-radius: 50px;
+        border: none;
+        background-color: #333;
+        color: #fff;
+        font-size: 1rem;
+        outline: none;
+        transition: all 0.3s;
+      }
+
+      .search:focus {
+        background-color: #444;
+        box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.3);
+      }
+
+      .search-icon {
+        position: absolute;
+        left: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 22px;
+        height: 22px;
+        opacity: 0.7;
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .hero {
+        height: 60vh;
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), 
+                    url('https://m.media-amazon.com/images/M/MV5BMzVkMTYyZDktNzBmNS00YTM1LTk1NTItNDk5ZjhhODU5MzlhXkEyXkFqcGc@._V1_.jpg') center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero-content {
+        max-width: 600px;
+        z-index: 2;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        color: #fff;
+        text-shadow: 3px 3px 10px rgba(0,0,0,0.9);
+      }
+
+      .hero p {
+        font-size: 1.3rem;
+        margin-bottom: 30px;
+      }
+
+      .container {
+        padding: 40px 5%;
+      }
+
+      .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+        padding-left: 10px;
+        border-left: 4px solid #e50914;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+        justify-items: center;
+      }
+
+      .card {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+      }
+
+      .card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .card:hover {
+        transform: scale(1.08) translateY(-10px);
+        box-shadow: 0 20px 40px rgba(229, 9, 20, 0.4);
+      }
+
+      .card-info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0,0,0,0.9));
+        padding: 20px 15px 15px;
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+
+      .card:hover .card-info {
+        opacity: 1;
+      }
+
+      .card-info h3 {
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+      }
+
+      .footer {
+        text-align: center;
+        padding: 40px 20px;
+        color: #888;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 768px) {
+        .search-container {
+          width: 55%;
+        }
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+      }
+
+      .no-results {
+        text-align: center;
+        font-size: 1.5rem;
+        padding: 60px 20px;
+        color: #aaa;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">BatchoyFlix</div>
+      
+      <div class="search-container">
+        <img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-1.png" 
+             class="search-icon" alt="search">
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search" 
+          placeholder="Search titles..." 
+          onkeyup="filterMovies()"
+        />
+      </div>
+
+      <div class="nav">
+        <span>Home</span>
+        <span>TV Shows</span>
+        <span>Movies</span>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Viva Batchoy</h1>
+        <p>Pinoy classics. Modern hits. All in one place.</p>
+      </div>
+    </section>
+
+    <!-- Content Grid -->
+    <div class="container">
+      <h2 class="section-title">Trending Now</h2>
+      <div class="grid" id="movieGrid">
+        <!-- Movies populated by JS -->
+      </div>
+    </div>
+
+    <div class="no-results" id="noResults">
+      No matches found 😢
+    </div>
+
+    <footer class="footer">
+      <p>&copy; 2026 BatchoyFlix • Made with ❤️ for Pinoy cinema</p>
+    </footer>
+
+    <script>
+      const movies = [
+        {
+          title: "DESIRE",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6czmzS3MyzcgrYozYPfw7sb_ajLNyg4zLbduUiHQ7OXYCmV498wiN2bQ&s=10"
+          
+        },
+        {
+          title: "UNANG TIKIM",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv3XtD9fJfKHPFaw_PB85_9YB4Dhu8XPl9Z3KKbRvn3qaW35oZ7-g9SAE&s=10"
+        },
+        {
+          title: "SUGAPA",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLY5KcgMjbZIgkUYj6o57-mLIXfwxlYeGmrHD60w-cOIDTufNFfmGCdMs&s=10"
+        },
+        {
+          title: "BUGAW",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKSTgtjQRSwmKq52MCCZx-7mkKktUghNbA68n_n1ubpRyLv_R_jxbIdpDi&s=10"
+        },
+        {
+          title: "PUSOY",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr-UqVab1mkbsOmyGW_xo-tYe93_sXTWUYyOxSYgAAxzAPl00br7Hns-kg&s=10"
+        },
+        {
+          title: "SALITAN",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKaSQUslwE4lf88Gn-vxh-jCqz92CT7l8bEHIhPue3JGq_WZdkWQMYDqc&s=10"
+        },
+        {
+          title: "SALITAN",
+          img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQYmE13B4eYX-l0aZsPle4QSt13fn3Ip9l4fO7YDISqfySZATLr6Tg6_fz&s=10"
+        },
+        {
+          title: "PIN/YA",
+          img: "https://m.media-amazon.com/images/M/MV5BMzVkMTYyZDktNzBmNS00YTM1LTk1NTItNDk5ZjhhODU5MzlhXkEyXkFqcGc@._V1_.jpg "
+          
+        }
+      ];
+
+      function renderMovies(filteredMovies) {
+        const grid = document.getElementById('movieGrid');
+        const noResults = document.getElementById('noResults');
+        grid.innerHTML = '';
+
+        if (filteredMovies.length === 0) {
+          noResults.style.display = 'block';
+          return;
+        }
+
+        noResults.style.display = 'none';
+
+        filteredMovies.forEach(movie => {
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.innerHTML = `
+            <img src="${movie.img}" alt="${movie.title}">
+            <div class="card-info">
+              <h3>${movie.title}</h3>
+              <p>Watch Now</p>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      function filterMovies() {
+        const input = document.getElementById('searchInput').value.toLowerCase();
+        const filtered = movies.filter(movie => 
+          movie.title.toLowerCase().includes(input)
+        );
+        renderMovies(filtered);
+      }
+
+      // Initial render
+      window.onload = () => {
+        renderMovies(movies);
+      };
+    </script>
+    
+  </body>
+</html>

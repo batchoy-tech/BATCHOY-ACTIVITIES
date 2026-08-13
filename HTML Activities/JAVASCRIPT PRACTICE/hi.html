@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let StudentName = "Benjamin Zimen D. Aulmo </br>";
+      document.write(StudentName);
+
+      let GradeLevel = 12;
+      document.write(GradeLevel + "</br>");
+
+      let Age = 17;
+      let NumberAge = parseInt(Age);
+      document.write(Age + "</br>");
+
+      function greetings() {
+        document.write("Welcome to Web Development </br>");
+      }
+      greetings();
+      greetings();
+
+      function Greet_name(name) {
+        document.write("Welcome to the system, " + name + "</br>");
+      }
+      Greet_name("Juan!");
+
+      function calculator(num1, num2) {
+        document.write("sum: " + (num1 + num2) + "<br>");
+        document.write("difference: " + (num1 - num2) + "<br>");
+        document.write("product: " + (num1 * num2) + "<br>");
+        document.write("quotient: " + (num1 / num2) + "<br>");
+      }
+
+      calculator(10, 5);
+    </script>
+  </body>
+</html>

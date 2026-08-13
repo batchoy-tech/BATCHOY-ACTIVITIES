@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=pp, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <button onclick="displayName()">Button</button>
+    <script> -->
+    <!-- // let x = 5;
+      // let y = 3;
+      // let z = x + y;
+
+      // document.write(z);
+        
+
+      
+      // let FirstName = "juan";
+      // let firstname = "john";
+      // document.write(FirstName);
+      // document.write(firstname);
+
+      // function displayName(){
+      //   alert("Juan");
+      // } -->
+    <!-- </script> -->
+
+    <!-- <script>
+  let fruit = "apple"
+  document.write( "My favorite is " + fruit + "<br>");
+
+  let carName = "ford"
+  document.write(carName);
+</script> -->
+
+    <!-- <script>
+  const fruit = "apple"
+  document.write(fruit);
+</script> -->
+
+    <!-- <script>
+  var fruitName1 = "apple";
+  document.write(fruitName1)
+</script> -->
+
+    <!-- <script>
+      let x = "1";
+      let y = "1";
+      let numberX = parseInt(x);
+      let numberY = parseInt(y);
+      document.write(numberX + numberY);
+    </script> -->
+
+    <!-- <script>
+      let x = "1.1";
+      let y = "1";
+      let numberX = parseFloat(x);
+      let numberY = parseFloat(y);
+      document.write(numberX + numberY);
+    </script> -->
+
+    <!-- <script>
+      function greet(name){
+        document.write("hello and goodmorning, " + name + "</br>")
+      }
+      greet("Juan")
+      greet("lo")
+      greet("sa")
+      greet("pa")
+      greet("po")
+    </script> -->
+
+    <!-- <script>
+      function add(num1, num2, num3){
+        return num1 + num2 + num3;
+      }
+
+      let sum = add(5,10,15);
+      document.write(sum);
+    </script> -->
+
+    <!-- <script>
+      let num = 11;
+      if(num % 2) == 0){
+        document.write("The number is Even")
+      }
+      else{
+        document.write("The Number is Odd")
+      }
+    </script> -->
+
+    <!-- <script>
+      let username_input = "techpro";
+      let username = "techpro";
+      let password_input = "password12";
+      let password = "password12";
+
+      if (username_input == username && password_input == password) {
+        document.write("Welcome");
+      } else {
+        document.write("You are not welcome");
+      }
+    </script> -->
+
+    <!-- <script>
+      let hasTicket = "false";
+      let isVip = "false";
+      
+
+      if (hasTicket || isVip) {
+        document.write("Welcome");
+      } else {
+        document.write("You are not welcome");
+      }
+    </script> -->
+
+    <!-- <button onclick="addScore()">add </button>
+<p id="scoreBoard"></p>
+       <script>
+     
+    let score = 0;
+    function addScore(){
+      score++ 
+      console.log("Score:" + score)
+    }
+    </script> -->
+
+    <!-- <button onclick="addScore()">add </button>
+<p id="scoreBoard"></p>
+       <script>
+     
+    let score = 0;
+    function addScore(){
+      score++ 
+      document.write("Score:" + score)
+    }
+    </script> -->
+
+    <!-- priorities the () -->
+    <!-- <script>
+      let answer = 5 + 3 * 2;
+      document.write(answer);
+    </script> -->
+
+    <!-- double click to show system error
+<button ondblclick="systemError()">Button</button>
+    <script>
+function systemError(){
+  alert("system error");
+}
+    </script> -->
+
+    <!-- one click to show error
+    <button click="systemError()">Button</button>
+    <script>
+function systemError(){
+  alert("system error");
+}
+    </script> -->
+
+    <!-- <h1 onmouseover="detectMouse()">Hello</h1>
+    <script>
+function detectMouse(){
+  alert("Mouse detected");
+}
+    </script> -->
+
+    <!-- <input type="text" onkeydown="detectKey()">
+    <script>
+      function detectKey(){
+        alert("detectKey");
+
+      }
+    </script> -->
+
+    <!-- <input type="text" oninput="displaytext(this.value)">
+<p id="output"></p>
+    <script>
+function displaytext(value){
+document.getElementById("output").textContent = value
+}
+    </script> -->
+
+    <!-- 
+    <select onchange="showSelection(this.value)">
+      <option>HTML</option>
+      <option>CSS</option>
+      <option>JAVA</option>
+      <option>RICE</option>
+      <option>HTML</option>
+    </select>
+    <p id="output"></p>
+    <script>
+      function showSelection(value){
+        document.getElementById("output").textContent = value
+      }
+    </script> -->
+
+    <!-- <form onsubmit="submitForm()">
+  <input type="text">
+<button type="submit">Submit</button>
+</form>
+<script>
+  function submitForm(){
+    alert("form Submitted");
+  }
+</script> -->
+
+    <!-- <button id="myButton">Button</button>
+<script>
+let button = document.getElementById("myButton");
+button.onclick = function(){
+  alert("Hello");
+}
+</script> -->
+
+    <!-- <button id="hiButton">Say Hi</button>
+<p id="output"></p>
+
+<script>
+  let button = document.getElementById("hiButton")
+  let output = document.getElementById("output")
+  button.addEventListener("click", function(){
+    output.textContent = "Hi"
+  })
+
+  button.addEventListener("mouseover", function(){
+    button.textContent = ":)"
+    output.textContent = "..."
+  }) -->
+
+    <!-- <button id="myButton">Button</button>
+  <script>
+    let button = document.getElementById("myButton")
+    button.addEventListener("click", function(event){
+      console.log(event.type);
+    })
+  </script>
+
+</script> -->
+
+    <!-- <input id="textInput" type="text">
+<script>
+  let textInput = document.getElementById("textInput");
+  textInput.addEventListener("keydown", function(e){
+    console.log(e.key);
+  })
+</script> -->
+
+    <!-- <style>
+      body {
+        background-color: aqua;
+      }
+      .Num1 {
+        position: absolute;
+        top: 40%;
+        left: 35%;
+        translate: -50% -50%;
+      }
+      .Num2 {
+        position: absolute;
+        top: 40%;
+        left: 60%;
+        translate: -50% -50%;
+      }
+
+      .result {
+        position: absolute;
+        top: 38%;
+        left: 48%;
+        translate: -50% -50%;
+        width: 35px;
+      height: 20px;
+      background-color: aliceblue;
+      text-align: center;
+      border-radius: 10px;
+      
+      }
+    </style>
+
+    <input class="Num1" id="num1" type="number" />
+    <input class="Num2" id="num2" type="number" />
+    <button class="+" id="addBTN">+</button>
+    <button class="-" id="subBTN">-</button>
+    <button class="*" id="multiBTN">*</button>
+    <button class="/" id="divBTN">/</button>
+    <p class="result" id="result"></p>
+    <script>
+      let num1 = document.getElementById("num1");
+      let num2 = document.getElementById("num2");
+      let addBTN = document.getElementById("addBTN");
+      let subBTN = document.getElementById("subBTN");
+      let multiBTN = document.getElementById("multiBTN");
+      let divBTN = document.getElementById("divBTN");
+      let result = document.getElementById("result");
+
+      addBTN.addEventListener("click", function () {
+        result.textContent = Number(num1.value) + Number(num2.value);
+      });
+
+      subBTN.addEventListener("click", function () {
+        result.textContent = Number(num1.value) - Number(num2.value);
+      });
+
+      multiBTN.addEventListener("click", function () {
+        result.textContent = Number(num1.value) * Number(num2.value);
+      });
+
+      divBTN.addEventListener("click", function () {
+        result.textContent = Number(num1.value) / Number(num2.value);
+      });
+    </script> -->
+
+    <!-- calculator -->
+
+    <!-- <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#00d2ff,#3a7bd5);
+}
+
+.calculator{
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+    width:340px;
+    text-align:center;
+}
+
+h1{
+    margin-bottom:20px;
+    color:#333;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    font-size:18px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#3a7bd5;
+}
+
+.result{
+    margin:20px 0;
+    padding:15px;
+    background:#f4f4f4;
+    border-radius:10px;
+    font-size:24px;
+    font-weight:bold;
+    color:#333;
+    min-height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+button{
+    padding:15px;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+#addBTN{background:#28a745;}
+#subBTN{background:#dc3545;}
+#multiBTN{background:#ff9800;}
+#divBTN{background:#2196f3;}
+
+.clear{
+    margin-top:15px;
+    width:100%;
+    background:#555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="calculator">
+
+    <h1>🔢 Calculator</h1>
+
+    <input type="number" id="num1" placeholder="">
+
+    <input type="number" id="num2" placeholder="">
+
+    <div class="result" id="result">0</div>
+
+    <div class="buttons">
+        <button id="addBTN">+</button>
+        <button id="subBTN">−</button>
+        <button id="multiBTN">×</button>
+        <button id="divBTN">÷</button>
+    </div>
+
+    <button class="clear" id="clearBTN">Clear</button>
+
+</div>
+
+<script>
+const num1 = document.getElementById("num1");
+const num2 = document.getElementById("num2");
+const result = document.getElementById("result");
+
+function getNumbers(){
+    if(num1.value === "" || num2.value === ""){
+        result.textContent = "Enter both numbers";
+        return null;
+    }
+
+    return {
+        a:Number(num1.value),
+        b:Number(num2.value)
+    };
+}
+
+document.getElementById("addBTN").onclick=()=>{
+    const nums=getNumbers();
+    if(!nums) return;
+    result.textContent=nums.a+nums.b;
+}
+
+document.getElementById("subBTN").onclick=()=>{
+    const nums=getNumbers();
+    if(!nums) return;
+    result.textContent=nums.a-nums.b;
+}
+
+document.getElementById("multiBTN").onclick=()=>{
+    const nums=getNumbers();
+    if(!nums) return;
+    result.textContent=nums.a*nums.b;
+}
+
+document.getElementById("divBTN").onclick=()=>{
+    const nums=getNumbers();
+    if(!nums) return;
+
+    if(nums.b===0){
+        result.textContent="Cannot divide by 0";
+        return;
+    }
+
+    result.textContent=(nums.a/nums.b).toFixed(2);
+}
+
+document.getElementById("clearBTN").onclick=()=>{
+    num1.value="";
+    num2.value="";
+    result.textContent="0";
+    num1.focus();
+}
+</script> -->
+
+    <!-- PASSWORD
+    <input type="password" id="password" />
+    <button id="loginBtn">Log</button>
+    <script>
+      let password = document.getElementById("password");
+      let loginBtn = document.getElementById("loginBtn");
+      let defaultPassword = "password";
+      loginBtn.addEventListener("click", function () {
+        if (password.value == defaultPassword);
+        document.write("TATATATATA");
+      });
+    </script> -->
+    <!-- 
+    GRADE
+    <label for="grade">Grade:</label>
+    <input type="number" name="" id="grade" />
+    <button id="subBtn">Submit</button>
+    <label for="result">Result:</label>
+    <p id="result"></p>
+    <script>
+      let grade = document.getElementById("grade");
+      let subBTN = document.getElementById("subBtn");
+      let result = document.getElementById("result");
+      let defaultgrade = 75;
+      subBTN.addEventListener("click", function () {
+        if (grade>=75){
+        result.textContent = "Yes"
+        }
+        else{
+          result.textContent = "failed"
+        }
+      })
+    </script> -->
+
+    <!-- <label for="grade">grade:</label>
+    <input type="numer" name="" id="grade" />
+    <button id="subBTN">Submit</button>
+    <p id="result"></p>
+    <script>
+           let grade = document.getElementById("grade");
+           let subBTN = document.getElementById("subBTN");
+           let result = document.getElementById("result");
+           subBTN.addEventListener("click", function () {
+             // 75 or below = F
+             // 95 or up = A
+             // 90 or up = B
+             // 85 = C
+             // 75 or up = D
+             if (grade.value <= 100 && grade.value >= 0){
+
+      
+
+             
+             if (grade.value >= 95) {
+               result.textContent = "A";
+             } else if (grade.value >= 90) {
+               result.textContent = "B";
+             } else if (grade.value >= 85) {
+               result.textContent = "C";
+             } else if (grade.value >= 75) {
+               result.textContent = "D";
+             } else {result.textContent = "F"}
+
+             }
+             else{
+                 result.textContent = "invalid input"
+               }
+           })
+    </script> -->
+
+    <!-- <label for="age">grade:</label>
+    <input type="numer" name="" id="age" />
+    <button id="subBTN">Submit</button>
+    <p id="result"></p>
+    <script>
+      let age = document.getElementById("age");
+      let subBTN = document.getElementById("subBTN");
+      let result = document.getElementById("result");
+      subBTN.addEventListener("click", function (){
+        let age = 18
+        let hasId = false
+
+        if (age >= 18){
+          if (hasId){
+            console.log("You are allowed")
+          }
+          else{
+            console.log("you need an id")
+          }
+        }
+else{
+  console.log("you need to be 18+ to proceed!")
+}
+      })
+      </Script> -->
+
+    <!-- <input type="text" id="Benj">
+<p id="Aulmo"></p>
+<button id="yes">Button</button>
+<script>
+let Benj = document.getElementById ("Benj");
+let Aulmo = document.getElementById ("Aulmo");
+let yes = document.getElementById ("yes");
+yes.addEventListener ("click", function(){
+  Aulmo.textContent = Benj.value
+})
+</script> -->
+
+    <!-- <h2>Day Finder</h2>
+
+    <script>
+        let day = parseInt(prompt("Enter a number (1-7):"));
+
+        switch (day) {
+            case 1:
+                alert("Monday");
+                break;
+
+            case 2:
+                alert("Tuesday");
+                break;
+
+            case 3:
+                alert("Wednesday");
+                break;
+
+            case 4:
+                alert("Thursday");
+                break;
+
+            case 5:
+                alert("Friday");
+                break;
+
+            case 6:
+                alert("Saturday");
+                break;
+
+            case 7:
+                alert("Sunday");
+                break;
+
+            default:
+                alert("Invalid input! Please enter a number from 1 to 7.");
+        }
+    </script> -->
+
+    <input type="text" id="user" />
+    <button id="btn">BTN</button>
+    <p id="error"></p>
+    <script>
+      let btn = document.getElementById("btn")
+      let input = document.getElementById("user")
+      let error = document.getElementById("error")
+      let defaultPassword = "123";
+      btn.addEventListener("click", function(){
+        while (input.value !== defaultPassword) {
+error.textContent = "error pass"
+        }
+      });
+    </script>
+  </body>
+</html>
